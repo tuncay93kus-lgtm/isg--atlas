@@ -1,0 +1,8 @@
+{
+  "appId": "com.isgatlasi.app",
+  "appName": "İSG Atlası",
+  "webDir": "www",
+  "backgroundColor": "#ffffff",
+  "android": { "allowMixedContent": false },
+  "ios": { "contentInset": "never" }
+}

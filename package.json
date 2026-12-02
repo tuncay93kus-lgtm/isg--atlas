@@ -1,0 +1,24 @@
+{
+  "name": "isg-atlasi",
+  "version": "0.3.0",
+  "private": true,
+  "description": "İSG Atlası — işyeri hekimliği ve iş güvenliği uzmanlığı sınavına hazırlık: konu modülleri, quizler, deneme sınavı",
+  "scripts": {
+    "sync": "npx cap sync",
+    "android": "npx cap sync android && npx cap open android",
+    "ios": "npx cap sync ios && npx cap open ios",
+    "icons": "npx @capacitor/assets generate --iconBackgroundColor '#00843d' --iconBackgroundColorDark '#00843d' --splashBackgroundColor '#00843d' --splashBackgroundColorDark '#08120d'"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/app": "^7.0.0",
+    "@capacitor/core": "^7.0.0",
+    "@capacitor/ios": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.5",
+    "@capacitor/cli": "^7.0.0",
+    "@fontsource/barlow": "^5.0.0",
+    "@fontsource/barlow-condensed": "^5.0.0"
+  }
+}
